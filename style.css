@@ -1,0 +1,186 @@
+:root {
+    --bg: rgba(255,255,255,0.7);
+    --text: #222;
+    --card: rgba(255,255,255,0.8);
+}
+
+body.dark {
+    --bg: rgba(0,0,0,0.5);
+    --text: #f1f1f1;
+    --card: rgba(0,0,0,0.6);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: var(--text);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-image: url('midia/sol.jpg');
+    transition: 0.4s;
+}
+
+body.dark {
+    background-image: url('midia/lua.png');
+}
+
+.container {
+    max-width: 500px;
+    margin: 60px auto;
+    background: var(--bg);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    backdrop-filter: blur(6px);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #007bff;
+    color: white;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.theme-btn {
+    background: #ffcc00;
+    margin-top: 15px;
+    width: 100%;
+}
+
+body.dark .theme-btn {
+    background: #5555ff;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    background: var(--card);
+    padding: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    gap: 10px;
+    transition: 0.3s;
+}
+
+li.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.actions button {
+    padding: 5px 10px;
+    font-size: 12px;
+    border-radius: 8px;
+}
+
+.done {
+    background: #28a745;
+}
+
+.remove {
+    background: #dc3545;
+}
+
+@media (max-width: 768px) {
+    .container {
+        max-width: 90%;
+        margin: 40px auto;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    button, input {
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .input-area {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .actions {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 250px) {
+    .container {
+        max-width: 95%;
+        margin: 20px auto;
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 16px;
+    }
+
+    input {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    button {
+        font-size: 12px;
+        padding: 6px;
+    }
+
+    li {
+        padding: 8px;
+        font-size: 12px;
+    }
+}
