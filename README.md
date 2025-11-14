@@ -1,17 +1,17 @@
 # to-do-list
 🚀 Funcionalidades
 
-➕ Adicionar tarefas
+➕ Adicionar tarefas: 
 Digite o nome da tarefa e clique em Adicionar.
 
-☑️ Marcar como concluída
+☑️ Marcar como concluída: 
 Clique no botão Concluir para riscar a tarefa.
 
-🗑️ Remover tarefas
+🗑️ Remover tarefas: 
 Clique em Remover para excluir permanentemente.
 
-🌙 / ☀️ Alternar tema
+🌙 / ☀️ Alternar tema: 
 Botão que muda entre tema claro (fundo com sol) e tema escuro (fundo com lua).
 
-📱 Totalmente responsivo
+📱 Totalmente responsivo: 
 Funciona em computadores, tablets, celulares e até smartwatches.
